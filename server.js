@@ -1,7 +1,7 @@
 const http = require('http');
 
 function getMessage() {
-  return 'Hello from Node.js! Welcome to my DevOps CI/CD project.';
+  return 'Hi from Node.js! Welcome to my DevOps CI/CD project.';
 }
 
 const server = http.createServer((req, res) => {
